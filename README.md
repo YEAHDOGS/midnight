@@ -1,6 +1,4 @@
-# sdm
-
-**Sex, Drugs, Music** — a new dating app for the animals in the jungle.
+# **Midnight** - a dating app for tonight
 
 > A music-first dating app. Swipe less, vibe more: match people by the
 > soundtrack they actually live to — gigs they go to, tracks they can't stop
@@ -9,7 +7,7 @@
 
 ## What is this?
 
-`sdm` is a **concept-stage** YEAHDOGS app skeleton. Right now it is an idea
+`midnight` is a **concept-stage** YEAHDOGS app skeleton. Right now it is an idea
 with a brand and a tagline — no code yet. The goal: a dating app that
 differentiates on music taste and real-world scenes instead of generic
 photo-swipe mechanics.
