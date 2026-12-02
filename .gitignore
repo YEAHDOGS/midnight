@@ -33,3 +33,45 @@ src/tauri/gen/
 *.njsproj
 *.sln
 *.sw?
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Stack: SvelteKit / Vite / Tailwind (DOGS house stack).
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/*
+
+# testing
+/coverage
+
+# sveltekit
+/.svelte-kit/
+/build
+
+# vite
+/dist
+*.local
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# local env files
+.env
+.env.*
+
+# typescript
+*.tsbuildinfo
+
+# editors
+.vscode/*
+!.vscode/extensions.json
+.idea
+!/.env.production

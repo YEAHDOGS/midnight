@@ -92,3 +92,7 @@ Locally, run `npm install`, `npm run build`, then `npm run cloudflare:dev` to se
 Selected targets: android, ios.
 
 `npm run tauri:dev` runs the native shell in development. `npm run tauri:build` builds for the current host. Release artifacts are produced by the manually triggered **Build apps** GitHub Actions workflow, with each selected target built on a compatible runner.
+
+## Earlier SDM planning
+
+The [original Midnight and SDM planning notes](docs/sdm/README.md) preserve the early concept, roadmap, and task list. The current demo prioritizes online profiles and includes simulated conversations.
