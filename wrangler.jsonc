@@ -1,0 +1,17 @@
+{
+  // DEMO ONLY: midnight.dogs.red as static files, nothing else. This is the config Wrangler finds from the repo root.
+  // There is no "main", so no Worker code is uploaded and no request ever runs a Worker: Cloudflare serves dist/
+  // straight from its asset store, which is free and uncounted. No Durable Objects, D1, R2, KV, crons or secrets.
+  // `npm run demo:check` (scripts/check-demo-deploy.js) fails the deploy if any of that is added here.
+  // The real backend is api/wrangler.jsonc. Do not deploy it while the site is demo-only.
+  "name": "midnight",
+  "compatibility_date": "2026-10-27",
+  "routes": [{ "pattern": "midnight.dogs.red", "custom_domain": true }],
+  // Custom domain only: no workers.dev URL and no per-version preview URLs
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    // No single-page-application fallback: the app has no path routes, and /api/* must answer 404, not index.html
+    "directory": "./dist"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "seed": [
+    { "name": "Velvet Comet", "mood": "awake", "minutesAgo": 1, "text": "3 a.m. and the fridge light is the brightest thing in my flat. Who else is up?" },
+    { "name": "Paper Fox", "mood": "ask", "minutesAgo": 3, "text": "Is it weird to miss a city you only visited for a weekend?" },
+    { "name": "Static Tide", "mood": "song", "minutesAgo": 6, "text": "Rain on the window, one bassline on loop, and I am not sorry." },
+    { "name": "Amber Sparrow", "mood": "confess", "minutesAgo": 9, "text": "I rehearse phone calls in the shower and then send a text anyway." },
+    { "name": "Lunar Willow", "mood": "wish", "minutesAgo": 14, "text": "I wish someone would argue with me about the best pancake topping right now." },
+    { "name": "Hollow Ember", "mood": "awake", "minutesAgo": 21, "text": "Night shift, break room, vending machine coffee. Tell me something good." },
+    { "name": "Neon Lantern", "mood": "ask", "minutesAgo": 33, "text": "What is a small thing that made today worth it?" },
+    { "name": "Faint Orbit", "mood": "confess", "minutesAgo": 47, "text": "I still wave back at people who were waving at someone behind me. Every time." }
+  ],
+  "incoming": [
+    { "mood": "awake", "text": "My neighbour is practising trumpet at midnight and honestly they are getting better." },
+    { "mood": "ask", "text": "If you could call anyone for five minutes tonight, who would pick up?" },
+    { "mood": "confess", "text": "I named my houseplants after the people I owe an apology." },
+    { "mood": "song", "text": "Found the mixtape I made at sixteen. The track order is a crime. Listening anyway." },
+    { "mood": "wish", "text": "A long train ride, a window seat and nowhere to be. That is the whole wish." },
+    { "mood": "awake", "text": "Just watched the street sweeper go by like a tiny slow parade." },
+    { "mood": "ask", "text": "Tea or cereal as a midnight meal? There is a right answer." },
+    { "mood": "confess", "text": "I pretend to check my phone so I do not have to walk past people I half know." },
+    { "mood": "awake", "text": "The moon looks like a thumbnail tonight. Go look, I will wait." },
+    { "mood": "wish", "text": "I want to be asked how I am by someone with time to hear the long version." },
+    { "mood": "song", "text": "Humming a tune I cannot name. Three notes down, two up. Anyone?" },
+    { "mood": "ask", "text": "What did you want to be at nine years old, and how close did you get?" },
+    { "mood": "confess", "text": "I cried at an advert for a bank. I do not even bank with them." },
+    { "mood": "awake", "text": "Finished the book. Now I am staring at the ceiling missing fictional people." },
+    { "mood": "wish", "text": "Somebody teach me to whistle with two fingers before sunrise." },
+    { "mood": "ask", "text": "Does anyone else save voice notes just to hear a laugh again?" },
+    { "mood": "song", "text": "Kitchen dancing in socks. The floor is fast and I regret nothing." },
+    { "mood": "confess", "text": "I have been wearing the same lucky jumper to every first date for three years." },
+    { "mood": "awake", "text": "Storm rolling in over the harbour. Counting seconds between flash and thunder." },
+    { "mood": "wish", "text": "One slow breakfast with someone who steals the last bite and grins about it." },
+    { "mood": "ask", "text": "What is the kindest thing a stranger ever said to you?" },
+    { "mood": "awake", "text": "Insomnia club roll call. Say here." }
+  ]
+}

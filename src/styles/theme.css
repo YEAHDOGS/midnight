@@ -1,20 +1,65 @@
-/* Theme: every color, theme token and custom breakpoint variant lives here, never in components.
+/* Theme: every color, font, easing, theme token and custom breakpoint variant lives here, never in components.
    Each --color-* token becomes Tailwind utilities, e.g. --color-neon-red -> text-neon-red, bg-neon-red/20.
    Literal copies of these colors exist only where CSS variables can't reach: src/styles/legacy-fallback.css
-   (Chrome 40 page) and the theme-color meta in index.html. Keep them in step. */
+   (Chrome 40 page) and the theme-color meta in index.html. Keep them in step.
+   Ink-on-surface pairs meet WCAG 2.2 AA (4.5:1 text, 3:1 UI). */
 
 /* Short screens (phones on their side, small phones, squat displays): compact layout variant, e.g. short:hidden */
 @custom-variant short (@media (max-height: 640px));
-/* Ultra-wide displays (21:9 and wider): spread content sideways instead of leaving empty bleed, e.g. ultrawide:grid-cols-4 */
+/* Room for a persistent side rail: tablets and up, plus phones on their side. Below it the rail is a bottom sheet (Discovery) */
+@custom-variant rail {
+  @media (min-width: 768px) {
+    @slot;
+  }
+
+  @media (min-width: 560px) and (max-height: 640px) {
+    @slot;
+  }
+}
+/* TVs and 10-foot screens: big type and spacing, e.g. tv:text-2xl */
+@custom-variant tv (@media (min-width: 1920px) and (min-height: 1000px));
+/* Ultra-wide displays (21:9 and wider): spread content sideways instead of leaving empty bleed, e.g. ultrawide:max-w-none */
 @custom-variant ultrawide (@media (min-aspect-ratio: 21/9) and (min-width: 1536px));
 
-/* Batman Beyond inspired neon-red / dark palette. Used across src/App.svelte and src/app.css. */
+/* Desktop in portrait (rotated monitors): stack panels into rows, e.g. tallscreen:grid-cols-1.
+   Declared last so it wins over rail:, tv: and ultrawide: on a rotated screen. */
+@custom-variant tallscreen (@media (min-width: 1024px) and (orientation: portrait));
+
+/* DOGS neon red on a midnight near-black. Used across src/App.svelte, src/components/ and src/app.css. */
 @theme {
-  --color-neon-red: #ff3344;
+  --color-neon-red: #ff3344;        /* brand, the one Connect button, the selected card, checked controls */
+  --color-neon-red-hover: #ff5a68;  /* Connect button hover */
   /* neon-red at 15%, literal so it works without color-mix() (Chrome < 111): scrollbar track edges in app.css */
   --color-neon-red-faint: rgb(255 51 68 / 15%);
-  --color-app: #050508;
-  --color-card: #0e0e12;
-  --color-card-hover: #14141a;
-  --color-muted: #8e8e9f;
+  --color-neon-red-soft: #2a0b10;   /* accent-tinted backgrounds: liked heart, error notice */
+  --color-accent-ink: #050508;      /* text on neon-red surfaces, 6:1 */
+  --color-app: #050508;             /* page background, the canvas behind the 1px grid */
+  --color-card: #0e0e12;            /* cards, the preferences rail, inputs */
+  --color-card-hover: #14141a;      /* hovered and raised surfaces */
+  --color-muted: #8e8e9f;           /* template-era secondary text; new code uses the ink tokens */
+  --color-line: #22222c;            /* the 1px grid boundaries between every panel */
+  --color-line-strong: #3a3a48;     /* focused and hovered borders, 3:1 against surfaces */
+  --color-ink: #f4f4f7;             /* primary text */
+  --color-ink-muted: #a3a3b4;       /* secondary text, 8:1 on app */
+  --color-ink-faint: #7c7c8e;       /* hints and counters, 4.6:1 on card */
+  --color-online: #3ddc84;          /* online dot and the Live pill */
+  --color-online-soft: #0a2717;     /* Live pill background */
+  --color-demo: #f5b83d;            /* everything simulated: the Demo mode pill, Simulated badges, Premium preview */
+  --color-demo-soft: #2b2108;       /* background behind demo-colored labels */
+  --color-scrim: #000000b3;         /* behind the preferences sheet and the connecting overlay */
+  /* Avatar backdrops for simulated profiles (ProfileCard), muted so ink stays AA on top */
+  --color-tint-1: #3a1418;
+  --color-tint-2: #3a2412;
+  --color-tint-3: #13301d;
+  --color-tint-4: #0f2f2e;
+  --color-tint-5: #12233d;
+  --color-tint-6: #281a3d;
+
+  /* Display face for the wordmark and names: system serifs, so nothing is fetched from a font host */
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  /* Fluid headline sizes: the entry hero, and names on profile cards */
+  --text-fluid-hero: clamp(2.25rem, 4vw + 4vh, 7rem);
+  --text-fluid-title: clamp(1.25rem, 1vw + 1.5vh, 2.5rem);
+  /* Overshooting spring for presses, the segmented thumb and card focus (ease-spring) */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }

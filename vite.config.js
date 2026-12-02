@@ -12,6 +12,7 @@ const APP_CSS_TARGET = ['chrome99', 'edge99', 'firefox97', 'safari15.4', 'ios15.
 const APP_JS_TARGET = ['chrome99', 'edge99', 'firefox97', 'safari16.4', 'ios16.4']
 // The optional Tauri shell lives in src/tauri; its Rust build output must not trigger dev reloads.
 const NATIVE_SHELL_GLOB = '**/src/tauri/**'
+const LOCAL_WORKER_ORIGIN = 'http://127.0.0.1:8787'
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -21,6 +22,8 @@ export default defineConfig({
   ],
   server: {
     watch: { ignored: [NATIVE_SHELL_GLOB] },
+    // `npm run cloudflare:dev` serves the Worker; the dev server forwards /api to it, WebSockets included
+    proxy: { '/api': { target: LOCAL_WORKER_ORIGIN, ws: true } },
   },
   build: {
     target: APP_JS_TARGET,

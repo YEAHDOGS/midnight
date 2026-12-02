@@ -1,0 +1,10 @@
+{
+  // Local-only Worker for the wall (never deployed). State lives in api/wall/dev/.wrangler/, which is git-ignored.
+  "name": "midnight-wall-dev",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-27",
+  "durable_objects": {
+    "bindings": [{ "name": "WALL_ROOM", "class_name": "WallRoom" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["WallRoom"] }]
+}

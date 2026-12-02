@@ -1,0 +1,113 @@
+{
+  "ratings": [
+    { "value": "need", "label": "Essential", "short": "Need" },
+    { "value": "like", "label": "Enjoy", "short": "Like" },
+    { "value": "curious", "label": "Curious", "short": "Curious" },
+    { "value": "no", "label": "Not for me", "short": "No" },
+    { "value": "limit", "label": "Hard limit", "short": "Limit" }
+  ],
+  "groups": [
+    { "id": "you", "title": "You", "hint": "How you see yourself. Change it whenever you like." },
+    { "id": "consent", "title": "Consent and care", "hint": "How you like to negotiate, check in and wind down." },
+    { "id": "boundaries", "title": "Boundaries", "hint": "Ground rules you hold for yourself and expect a partner to respect." },
+    { "id": "interests", "title": "Interests and hard limits", "hint": "Rate only what you want to. A hard limit that is used in matching hides anyone who calls the same thing essential." },
+    { "id": "partner", "title": "Desired partner", "hint": "Who you would like to meet. Leave empty for no preference." }
+  ],
+  "questions": [
+    { "id": "int.role", "group": "you", "kind": "single", "label": "Role", "options": [
+      { "value": "dominant", "label": "Dominant" },
+      { "value": "submissive", "label": "Submissive" },
+      { "value": "switch", "label": "Switch" },
+      { "value": "top", "label": "Top" },
+      { "value": "bottom", "label": "Bottom" },
+      { "value": "versatile", "label": "Versatile" },
+      { "value": "vanilla", "label": "Vanilla" },
+      { "value": "exploring", "label": "Still exploring" }
+    ] },
+    { "id": "int.experience", "group": "you", "kind": "single", "label": "Experience", "options": [
+      { "value": "new", "label": "New to this" },
+      { "value": "some", "label": "Some experience" },
+      { "value": "experienced", "label": "Experienced" },
+      { "value": "veteran", "label": "Many years" }
+    ] },
+    { "id": "int.dynamic", "group": "you", "kind": "multi", "label": "Kind of connection", "options": [
+      { "value": "romantic", "label": "Romantic partnership" },
+      { "value": "ongoing", "label": "Ongoing dynamic" },
+      { "value": "bedroom", "label": "Bedroom only" },
+      { "value": "casual", "label": "Casual play" },
+      { "value": "mentoring", "label": "Learning together" },
+      { "value": "online", "label": "Online only" }
+    ] },
+    { "id": "int.pace", "group": "you", "kind": "single", "label": "Pace", "options": [
+      { "value": "slow", "label": "Slow, trust first" },
+      { "value": "steady", "label": "Steady" },
+      { "value": "direct", "label": "Direct" }
+    ] },
+
+    { "id": "int.negotiation", "group": "consent", "kind": "single", "label": "Negotiation", "options": [
+      { "value": "upfront", "label": "Talk it all through first" },
+      { "value": "checklist", "label": "Swap checklists" },
+      { "value": "gradual", "label": "Agree step by step" }
+    ] },
+    { "id": "int.safeword", "group": "consent", "kind": "single", "label": "Stop signal", "options": [
+      { "value": "traffic", "label": "Green, yellow, red" },
+      { "value": "word", "label": "One safeword" },
+      { "value": "nonverbal", "label": "Non-verbal signal" },
+      { "value": "plain", "label": "Plain words" }
+    ] },
+    { "id": "int.checkins", "group": "consent", "kind": "single", "label": "Check-ins", "options": [
+      { "value": "often", "label": "Often" },
+      { "value": "transitions", "label": "Before anything new" },
+      { "value": "after", "label": "Mostly afterwards" }
+    ] },
+    { "id": "int.aftercare", "group": "consent", "kind": "multi", "label": "Aftercare", "options": [
+      { "value": "cuddling", "label": "Cuddling" },
+      { "value": "talking", "label": "Talking it over" },
+      { "value": "quiet", "label": "Quiet together" },
+      { "value": "reassurance", "label": "Reassurance" },
+      { "value": "food", "label": "Water and a snack" },
+      { "value": "warmth", "label": "Blanket and warmth" },
+      { "value": "space", "label": "Time alone" },
+      { "value": "nextday", "label": "Next-day message" }
+    ] },
+
+    { "id": "int.boundaries", "group": "boundaries", "kind": "multi", "label": "My ground rules", "options": [
+      { "value": "safeword-final", "label": "A stop signal ends everything, no questions" },
+      { "value": "sober", "label": "Sober only" },
+      { "value": "protection", "label": "Protection always" },
+      { "value": "health-talk", "label": "Sexual health talk first" },
+      { "value": "no-recording", "label": "No photos or recordings" },
+      { "value": "no-marks", "label": "No lasting marks" },
+      { "value": "no-surprises", "label": "Nothing new without asking" },
+      { "value": "discretion", "label": "Discretion in public" },
+      { "value": "public-first", "label": "Meet in public first" }
+    ] },
+
+    { "id": "int.act.sensual", "group": "interests", "kind": "rating", "label": "Sensual touch and massage" },
+    { "id": "int.act.praise", "group": "interests", "kind": "rating", "label": "Praise and affirmation" },
+    { "id": "int.act.teasing", "group": "interests", "kind": "rating", "label": "Teasing and anticipation" },
+    { "id": "int.act.talk", "group": "interests", "kind": "rating", "label": "Explicit talk" },
+    { "id": "int.act.roleplay", "group": "interests", "kind": "rating", "label": "Role-play and scenarios" },
+    { "id": "int.act.power", "group": "interests", "kind": "rating", "label": "Power exchange" },
+    { "id": "int.act.protocol", "group": "interests", "kind": "rating", "label": "Rules, rituals and protocol" },
+    { "id": "int.act.service", "group": "interests", "kind": "rating", "label": "Acts of service" },
+    { "id": "int.act.restraint", "group": "interests", "kind": "rating", "label": "Light restraint" },
+    { "id": "int.act.rope", "group": "interests", "kind": "rating", "label": "Rope and bondage" },
+    { "id": "int.act.sensory", "group": "interests", "kind": "rating", "label": "Blindfolds and sensory play" },
+    { "id": "int.act.temperature", "group": "interests", "kind": "rating", "label": "Temperature play" },
+    { "id": "int.act.impact-light", "group": "interests", "kind": "rating", "label": "Light impact" },
+    { "id": "int.act.impact-heavy", "group": "interests", "kind": "rating", "label": "Heavy impact" },
+    { "id": "int.act.primal", "group": "interests", "kind": "rating", "label": "Rough-and-tumble play" },
+    { "id": "int.act.toys", "group": "interests", "kind": "rating", "label": "Toys" },
+    { "id": "int.act.attire", "group": "interests", "kind": "rating", "label": "Costume and fetish wear" },
+    { "id": "int.act.symbols", "group": "interests", "kind": "rating", "label": "Collars and symbols of a dynamic" },
+    { "id": "int.act.embarrassment", "group": "interests", "kind": "rating", "label": "Consensual embarrassment play" },
+    { "id": "int.act.watching", "group": "interests", "kind": "rating", "label": "Watching or being watched, among consenting adults" },
+    { "id": "int.act.group", "group": "interests", "kind": "rating", "label": "More than two" },
+    { "id": "int.act.events", "group": "interests", "kind": "rating", "label": "Community events and play spaces" },
+
+    { "id": "want.roles", "group": "partner", "kind": "multi", "label": "Their role", "optionsFrom": "int.role", "hint": "Used in matching, this hides people whose shared role is not on your list." },
+    { "id": "want.experience", "group": "partner", "kind": "multi", "label": "Their experience", "optionsFrom": "int.experience", "hint": "Used in matching, this hides people whose shared experience is not on your list." },
+    { "id": "want.pace", "group": "partner", "kind": "multi", "label": "Their pace", "optionsFrom": "int.pace" }
+  ]
+}

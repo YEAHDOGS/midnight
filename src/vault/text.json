@@ -1,0 +1,51 @@
+{
+  "title": "Locked album",
+  "adultBadge": "18+",
+  "close": "Close locked album",
+  "disclosure": "Demo only: synthetic placeholders, nothing uploaded, sent or saved. No app can prevent screenshots, and revoking can't recall a copy.",
+  "gateTitle": "Adults only",
+  "gateBody": "Locked albums are for private, intimate media between consenting adults. Confirm you are 18 or older to continue.",
+  "gateConfirm": "I am 18 or older",
+  "gateBack": "Go back",
+  "listLabel": "Your album and your matches",
+  "mine": "Your album",
+  "mineCount": "{count} of {max} placeholders",
+  "mineHint": "Only a match you grant can open this, one person at a time. Matching alone unlocks nothing.",
+  "mineEmpty": "Your album is empty.",
+  "addItem": "Add placeholder",
+  "removeItem": "Remove placeholder {index}",
+  "item": "Placeholder {index}",
+  "synthetic": "Synthetic",
+  "noMatches": "No matches yet. A new match appears here with nothing shared.",
+  "status": { "locked": "Locked", "offered": "Waiting", "open": "Open" },
+  "matchStatus": "Yours: {out}. Theirs: {in}.",
+  "outTitle": "Your album for {name}",
+  "out": {
+    "locked": "Private. {name} can't see your album, its size, or whether you have one.",
+    "offered": "Granted. It stays shut until {name} chooses to open it.",
+    "open": "Open. {name} can view your placeholders until either of you closes it."
+  },
+  "grant": "Grant {name} access",
+  "revoke": "Revoke access",
+  "inTitle": "{name}'s album for you",
+  "in": {
+    "locked": "Locked. Nothing is shown unless {name} shares an album with you.",
+    "offered": "{name} is offering a private album. It opens only if you choose to.",
+    "open": "Open. You both agreed, and either of you can close it at any time."
+  },
+  "open": "Open album",
+  "closeMine": "Close it for me",
+  "covered": "Covered until you ask.",
+  "reveal": "Show",
+  "cover": "Cover",
+  "simLabel": "Simulate {name}",
+  "sim": {
+    "partnerOpen": "Opens yours",
+    "partnerClose": "Closes yours",
+    "partnerGrant": "Shares theirs",
+    "partnerRevoke": "Revokes theirs"
+  },
+  "remove": "Remove match",
+  "block": "Block",
+  "resetHint": "Removing or blocking wipes every grant and choice between you."
+}

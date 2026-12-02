@@ -2,20 +2,19 @@
 
 Rules for every AI agent working in this repository.
 
-<!-- setup:project -->
 ## Project
-- **Name**: DOGS Svelte Template (`@dogs/svelte-template`)
-- **What it is**: The starter every DOGS app is created from. `node start.js` asks for app details and target platforms, creates the app configuration, then removes setup-only files.
-- Keep `start.js` and `addons/` working whenever the template changes. A generated app must be ready to install and run.
-- **Main tech stack**: Vite, Svelte 5, Tailwind CSS v4, JavaScript with JSDoc, Cloudflare Workers, D1, R2, Pages, Workers, and optional Tauri 2 native shells. No ORM. No TS.
-<!-- /setup:project -->
+- **Name**: Midnight (`midnight`)
+- **What it is**: Local-first dating and random chat by DOGS.
+- **Target platforms**: web, android, ios
+- **Main tech stack**: Vite, Svelte 5, Tailwind CSS v4, JavaScript with JSDoc, Cloudflare Workers, D1, R2, Pages, and Tauri 2. Database access uses Cloudflare bindings and APIs directly; no ORM.
+- Created from the DOGS Svelte template.
 
 ## Cloudflare environments
 - The architecture is Cloudflare serverless. Choose the deployment target by what the app needs:
   - **No data and no logins**: deploy the static build to Cloudflare Pages. No Worker, D1 or R2.
   - **Data or logins**: serve the app from Cloudflare Workers, with an API that connects to D1, R2 and other bindings. The web and native clients reach data only through that API.
 - Use Cloudflare Workers and D1 for serverless logic and relational data, with R2 for object storage when needed. Use Cloudflare bindings and D1 APIs directly. Stay inside the free tier, cache responses, lazy load, and cache data locally so each visitor makes as few requests as possible but cache smart so that a changed R2 file is recognizable and responsible as soon as possible.
-- Server code lives in `api/`: Pages Functions in `api/functions/`, SQL migrations in `api/migrations/`, Wrangler config in `api/wrangler.jsonc`. The optional Tauri shell lives in `src/tauri/`.
+- Server code lives in `api/`: the Worker and its Durable Objects in `api/src/`, tests in `api/test/`, SQL migrations in `api/migrations/`, Wrangler config in `api/wrangler.jsonc`. The optional Tauri shell lives in `src/tauri/`.
 - Database changes require versioned SQL migrations. SQL migrations are the source of truth; do not duplicate database schemas in application code.
 - Environments depend on the deployment target, and each one is isolated:
   - **Static Pages apps** have two environments and optional staging environment:
@@ -43,9 +42,7 @@ Never write the owner's name, pseudonym, alias, or any personal information anyw
 - `master` is the root, default and production branch, here and in every app made from this template. There is no `main` branch: never create one, push to one, target one with a pull request, or reference one in workflows, docs or Cloudflare settings.
 - Start every task from an up-to-date `master` unless told to build on another branch.
 - Branch per task, named `[agent]-[month]-[feature-name]`: your agent name in lowercase, the two-digit month, and a short kebab-case feature name. Example: `codex-10-tauri-shell`.
-<!-- setup:git -->
 - Commit to your feature branch as you go, in small, described steps. When the task is verified, report the branch name so it can be reviewed, pushed and merged.
-<!-- /setup:git -->
 - Generated data, background-script output and local builds belong in `.gitignore`.
 
 ## Stack
@@ -104,8 +101,14 @@ Every screen gets its own deliberate layout on mobile portrait, mobile landscape
 - No unit tests for ordinary code unless asked. When a change touches the landing page, check that the branding lettering hasn't moved by a single pixel.
 - Add JSDoc only to new classes, methods and main utility functions, inline and short.
 
-<!-- setup:desktop -->
-<!-- /setup:desktop -->
+## Native apps (Tauri 2)
+- Selected native targets: android, ios.
+- `src/tauri/` is the Rust shell; the Svelte/Vite web app remains the product and must continue to build independently.
+- Detect native-only behavior with `isTauri()` from `@tauri-apps/api/core`. Keep web behavior available when running in a browser.
+- `npm run tauri:dev` opens the Tauri development shell. `npm run tauri:build` builds the current host target. `npm run tauri:build:platforms` builds the selected native targets where the host toolchain supports them.
+- Release builds are manually triggered from `.github/workflows/build-apps.yml`. Each selected platform is built on its required GitHub-hosted runner and uploaded as an artifact.
+- Android builds require Android Studio command line tools and an installed SDK/NDK; iOS builds require macOS and Xcode. Linux and Windows builds use their native runner toolchains.
+- Check native window layouts down to 320×320; every responsive layout requirement applies.
 
 # System Prompt: AAA Superpower Architecture Blueprint
 You are an expert interactive front-end engineer specializing in award-winning digital experiences. Replicate the core visual framework of the Superpower.com design system with flawless token execution. Avoid generic corporate bento grids. Focus on a high-fidelity, fluid layout structured around a continuous vertical alignment concept (human spine aesthetic).

@@ -1,0 +1,56 @@
+name: Deploy demo to Cloudflare
+
+# DEMO ONLY. midnight.dogs.red is a static site for now: wrangler.jsonc in the repo root has no Worker code and no
+# bindings, so nothing here creates Durable Objects, D1, R2 or a staging Worker. Only master deploys; other branches
+# and pull requests are not deployed. The backend in api/wrangler.jsonc is never deployed by this workflow.
+# When the backend goes live, bring back the staging and production Worker steps (see README "Demo deploy").
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-deploy-production
+  cancel-in-progress: false
+
+env:
+  NODE_VERSION: "24"
+  # Pinned so a new Wrangler major cannot change what a deploy does
+  WRANGLER: wrangler@4
+
+jobs:
+  deploy:
+    name: Production (static demo)
+    # workflow_dispatch can be started from any branch; only master may reach production
+    if: github.ref_name == 'master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - name: Install
+        run: if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+      - name: Build
+        run: npm run build
+      - name: Check the deploy is static-only
+        run: node scripts/check-demo-deploy.js
+      - name: Dry run
+        run: npx --yes "$WRANGLER" deploy --config wrangler.jsonc --dry-run
+      - name: Check deploy credentials
+        id: credentials
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ]; then echo "ready=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "::warning::CLOUDFLARE_API_TOKEN is not set, so this build was not deployed. Deploy by hand with: npm run demo:deploy"
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      - name: Deploy static assets
+        if: steps.credentials.outputs.ready == 'true'
+        run: npx --yes "$WRANGLER" deploy --config wrangler.jsonc
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

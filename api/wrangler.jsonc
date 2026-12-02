@@ -1,0 +1,29 @@
+{
+  // Top level is production. `--env preview` deploys the isolated staging Worker on workers.dev.
+  "name": "midnight",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-27",
+  "workers_dev": false,
+  "routes": [{ "pattern": "midnight.dogs.red", "custom_domain": true }],
+  "assets": {
+    "directory": "../dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "LOBBY", "class_name": "Lobby" }]
+  },
+  // SQLite-backed classes are the only Durable Objects on the free plan
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Lobby"] }],
+  "observability": { "enabled": true },
+  "env": {
+    "preview": {
+      "name": "midnight-preview",
+      "workers_dev": true,
+      "routes": [],
+      "durable_objects": {
+        "bindings": [{ "name": "LOBBY", "class_name": "Lobby" }]
+      }
+    }
+  }
+}
