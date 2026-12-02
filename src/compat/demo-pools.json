@@ -1,0 +1,5 @@
+{
+  "fav.movies": ["Spirited Away", "Casablanca", "The Third Man", "Seven Samurai", "Amélie", "Moonlight", "Parasite", "In the Mood for Love", "Before Sunrise", "Blade Runner", "The Apartment", "Cinema Paradiso", "Portrait of a Lady on Fire", "Paddington 2", "Mad Max: Fury Road", "Lost in Translation"],
+  "fav.music": ["Kind of Blue", "Rumours", "Blue", "Purple Rain", "OK Computer", "Buena Vista Social Club", "The Miseducation of Lauryn Hill", "Homogenic", "Remain in Light", "What's Going On", "Disintegration", "Discovery", "Pet Sounds", "Hounds of Love", "A Love Supreme", "Carrie & Lowell"],
+  "fav.books": ["Pride and Prejudice", "The Left Hand of Darkness", "One Hundred Years of Solitude", "Jane Eyre", "The Master and Margarita", "Frankenstein", "Beloved", "The Book of Disquiet", "Middlemarch", "Kindred", "The Remains of the Day", "Invisible Cities", "Giovanni's Room", "The Dispossessed", "Rebecca", "Piranesi"]
+}

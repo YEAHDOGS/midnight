@@ -1,0 +1,24 @@
+{
+  "nav": "Midnight sections",
+  "tabs": {
+    "meet": "Meet",
+    "callers": "Callers",
+    "wall": "Wall",
+    "profile": "Profile",
+    "compat": "Fit",
+    "vault": "Album"
+  },
+  "tabTitles": {
+    "meet": "Meet: discover people and connect",
+    "callers": "Live Callers: voice calls by topic",
+    "wall": "The Wall: one global feed",
+    "profile": "Your profile",
+    "compat": "Compatibility: favorites, personality and private preferences",
+    "vault": "Locked album"
+  },
+  "person": {
+    "shared": "What {name} shares",
+    "sharedHint": "Simulated answers. Only what {name} chose to make public is shown here.",
+    "sharedEmpty": "{name} has not made any answers public."
+  }
+}

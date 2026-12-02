@@ -1,0 +1,211 @@
+{
+  "brand": "Midnight",
+  "badge": "18+",
+  "adultsOnly": "Adults only",
+  "noticeDemo": "Everyone here is simulated and nothing leaves this device.",
+  "noticeDemoShort": "Demo only",
+  "noticeLive": "Dating and chat for adults.",
+  "legalNav": "Legal and safety",
+  "links": { "terms": "Terms", "privacy": "Privacy", "rules": "Rules", "report": "Report" },
+
+  "gateTitle": "Adults only.",
+  "gateLead": "Midnight is dating and chat for people aged 18 or older.",
+  "gateDemo": "This is a demo. Everyone you meet here is simulated, and nothing you enter leaves this device.",
+  "birthLegend": "Your date of birth",
+  "birthWhy": "Used once to check your age. It is not saved or sent.",
+  "day": "Day",
+  "month": "Month",
+  "year": "Year",
+  "dayPlaceholder": "DD",
+  "monthPlaceholder": "MM",
+  "yearPlaceholder": "YYYY",
+  "acceptBefore": "I have read and accept the",
+  "acceptTerms": "Terms",
+  "acceptPrivacy": "Privacy notice",
+  "acceptAnd": "and",
+  "acceptRules": "Community rules",
+  "enter": "Enter Midnight",
+  "invalidDate": "Enter a real date of birth, in numbers.",
+  "deniedTitle": "Midnight is for adults.",
+  "deniedBody": "You need to be 18 or older to use Midnight, so we can't let you in.",
+  "deniedNote": "This device remembers that answer for 24 hours. Your date of birth was not saved.",
+
+  "dialogLabel": "Legal and safety",
+  "documents": "Document",
+  "close": "Close",
+  "updated": "Version {version}",
+  "acceptedOn": "You accepted these documents on this device on {date}.",
+  "withdraw": "Withdraw acceptance",
+  "withdrawHint": "You'll be asked your age again before you can go on.",
+
+  "reportTitle": "Report a person or a problem",
+  "reportIntroDemo": "This is a demo: the people here are simulated and no moderation team is behind it. A report is saved on this device only, so you can see how reporting works. Nothing is sent.",
+  "reportIntroLive": "In this version a report is saved on this device only and is not sent to a moderator. Leaving a chat ends contact with that person straight away.",
+  "reportEmergency": "If you or someone else is in immediate danger, call your local emergency number. If you think a child is being harmed or exploited, tell the police or your national child-protection hotline.",
+  "reportReason": "What happened",
+  "reportReasons": {
+    "underage": "Someone who seems to be under 18",
+    "harassment": "Harassment, threats or hate",
+    "consent": "Sexual content without consent",
+    "scam": "Scam, spam or asking for money",
+    "impersonation": "Fake profile or impersonation",
+    "other": "Something else"
+  },
+  "reportDetails": "Details",
+  "reportDetailsPlaceholder": "Who, and what happened? Leave out anything you don't want kept on this device.",
+  "reportSubmit": "Save report",
+  "reportSaved": "Report saved on this device.",
+  "reportFailed": "This device wouldn't store the report. Check that site storage is allowed.",
+
+  "docs": {
+    "terms": {
+      "title": "Terms of use",
+      "sections": [
+        {
+          "heading": "1. Adults only",
+          "body": [
+            "Midnight is for adults. You may use it only if you are 18 or older, and old enough to use adult dating services under the law where you live.",
+            "Before anything else we ask for your date of birth. If it shows you are under 18, you cannot use Midnight. Giving a false date of birth breaks these terms."
+          ]
+        },
+        {
+          "heading": "2. What Midnight is",
+          "body": [
+            { "only": "demo", "text": "This build of Midnight is a demonstration. Every profile, match, message and call in it is simulated. There are no real people on the other side, no accounts and no payments. \"Premium\" is a preview: nothing is sold and nothing is charged." },
+            { "only": "live", "text": "Midnight pairs you with other adults for text, voice and video chat. It also has a demo mode, clearly marked, in which every profile and conversation is simulated." },
+            "Midnight is made by DOGS."
+          ]
+        },
+        {
+          "heading": "3. Accepting these terms",
+          "body": [
+            "You accept these terms, the Privacy notice and the Community rules by ticking the box on the entry screen. The date and the version you accepted are recorded on your device. If the documents change, you are asked to accept the new version before you go on.",
+            "You can withdraw your acceptance at any time from this screen. You then have to stop using Midnight until you accept again."
+          ]
+        },
+        {
+          "heading": "4. Your conduct",
+          "body": [
+            "You agree to follow the Community rules. You are responsible for what you type, say, show and share.",
+            "Do not use Midnight to break the law, to harm anyone, or to contact anyone under 18."
+          ]
+        },
+        {
+          "heading": "5. Your safety",
+          "body": [
+            "Midnight does not run background checks and does not verify anyone's identity. Treat people you meet online with care: never send money, never share passwords or financial details, and think before sharing where you live or work.",
+            "If you decide to meet someone in person, meet in a public place and tell someone you trust."
+          ]
+        },
+        {
+          "heading": "6. No warranty",
+          "body": [
+            "Midnight is provided as it is, without any promise that it will be available, free of errors or fit for a particular purpose. As far as the law allows, DOGS is not liable for loss or harm arising from your use of it. Nothing here limits rights the law does not let you give up."
+          ]
+        },
+        {
+          "heading": "7. Stopping",
+          "body": [
+            "You can stop using Midnight whenever you like. Clearing this site's data in your browser removes everything Midnight has saved on your device."
+          ]
+        },
+        {
+          "heading": "8. Contact",
+          "body": [
+            "Midnight is made by DOGS. You can reach DOGS through dogs.red."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy notice",
+      "sections": [
+        {
+          "heading": "What stays on your device",
+          "body": [
+            "Midnight keeps the following in your browser's storage, on this device: the name, city and country you type, your preferences, what you did in the demo (likes, passes and the simulated Premium switch), any reports you save, and the outcome of the age check with the date and the version of the documents you accepted.",
+            "Your date of birth is used once to work out your age and is then discarded. It is never saved and never sent. If the age check fails, only that outcome is remembered, for 24 hours."
+          ]
+        },
+        {
+          "heading": "What leaves your device",
+          "body": [
+            { "only": "demo", "text": "Nothing. This demo build has no connection to the Midnight service: it is built so that it cannot send your profile, your messages or anything else to a server. It has no analytics, no advertising and no tracking cookies." },
+            { "only": "demo", "text": "As with any website, the company hosting these pages receives your IP address and browser details when the pages load, and may keep standard access logs." },
+            { "only": "live", "text": "In demo mode, nothing: the demo never contacts the Midnight service." },
+            { "only": "live", "text": "When you go live, your name, city, country and preferences are sent to the Midnight service so it can pair you with someone, and what you send in a chat is relayed to the person you are paired with. If you leave city and country empty, the service uses the approximate location of your network connection." },
+            { "only": "live", "text": "Voice and video calls connect your device to the other person's device, which can reveal your IP address to them." }
+          ]
+        },
+        {
+          "heading": "Camera and microphone",
+          "body": [
+            "Midnight asks for your camera or microphone only when you start a voice or video call or record a voice note, and your browser asks for your permission first. You can take that permission back in your browser's settings."
+          ]
+        },
+        {
+          "heading": "Deleting your data",
+          "body": [
+            "\"Reset demo\" in Preferences clears your demo likes and passes. Clearing this site's data in your browser removes everything else, including your profile, saved reports and the record of the age check."
+          ]
+        },
+        {
+          "heading": "Under 18",
+          "body": [
+            "Midnight is not for anyone under 18 and does not knowingly keep information about them."
+          ]
+        }
+      ]
+    },
+    "rules": {
+      "title": "Community rules",
+      "sections": [
+        {
+          "heading": "Adults only, always",
+          "body": [
+            "Everyone on Midnight must be 18 or older. Do not use Midnight if you are younger, and do not try to contact anyone who is.",
+            "Sexual content involving anyone under 18 is banned without exception, including drawings, role-play and jokes. Report it."
+          ]
+        },
+        {
+          "heading": "Consent comes first",
+          "body": [
+            "Ask before you send or show anything sexual, and stop when someone says no or goes quiet.",
+            "Never record, screenshot or share a chat, voice note or call without the other person's clear agreement. Never share intimate images of anyone without their consent."
+          ]
+        },
+        {
+          "heading": "Be decent",
+          "body": [
+            "No harassment, threats, stalking or pressure. No hate or abuse about someone's race, ethnicity, religion, gender, sexuality, disability, body or age.",
+            "Anyone may end a conversation at any time, for any reason. Let them go."
+          ]
+        },
+        {
+          "heading": "Be real",
+          "body": [
+            "Do not pretend to be someone else. Do not use Midnight to advertise, to sell anything including sexual services, to ask for money, or to run scams."
+          ]
+        },
+        {
+          "heading": "Protect privacy",
+          "body": [
+            "Do not share anyone else's personal details, such as their full name, address, workplace, phone number or accounts, without their permission."
+          ]
+        },
+        {
+          "heading": "Stay within the law",
+          "body": [
+            "Nothing illegal: no threats of violence, no trafficking, no illegal goods or content."
+          ]
+        },
+        {
+          "heading": "See something? Report it",
+          "body": [
+            "Use Report, at the bottom of every screen, to flag a person or a problem. If someone is in danger, call your local emergency number first."
+          ]
+        }
+      ]
+    }
+  }
+}

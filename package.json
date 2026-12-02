@@ -1,0 +1,34 @@
+{
+  "name": "midnight",
+  "description": "Local-first dating and random chat by DOGS.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest",
+    "test:ui": "vitest run --ui",
+    "test:ui:coverage": "vitest run --ui --coverage",
+    "cloudflare:dev": "cd api && npx --yes wrangler dev",
+    "demo:check": "node scripts/check-demo-deploy.js",
+    "demo:dry-run": "npm run build && npm run demo:check && npx --yes wrangler@4 deploy --config wrangler.jsonc --dry-run",
+    "demo:deploy": "npm run build && npm run demo:check && npx --yes wrangler@4 deploy --config wrangler.jsonc",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "tauri:build:platforms": "node scripts/build-platforms.js android ios"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@tailwindcss/vite": "^4.3.3",
+    "svelte": "^5.57.3",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.3.5",
+    "vitest": "^5.0.3",
+    "@tauri-apps/cli": "^2.12.4"
+  },
+  "dependencies": {
+    "@lucide/svelte": "^1.62.0",
+    "@tauri-apps/api": "^2.12.4"
+  }
+}

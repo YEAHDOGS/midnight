@@ -1,0 +1,28 @@
+{
+  "greeting": ["hey, I'm {name}", "it's past midnight in {city} and I can't sleep. what's keeping you up?"],
+  "rules": [
+    { "match": ["hello", "hi", "hey", "yo", "sup"], "replies": ["hey you 🌙", "hi! glad somebody else is awake"] },
+    { "match": ["how are you", "how r u", "hows it going", "how's it going"], "replies": ["honestly? wired. too much coffee, not enough plans. you?", "better now that I'm talking to someone"] },
+    { "match": ["where", "city", "from", "live"], "replies": ["{city}, born and raised. have you ever been?", "I'm in {city}. the lights never really go out here"] },
+    { "match": ["name", "who are you"], "replies": ["{name}. and you are?", "I go by {name} 😌"] },
+    { "match": ["music", "song", "listen", "band"], "replies": ["I've had the same synthwave playlist on loop all week", "anything with a slow bassline at this hour. what about you?"] },
+    { "match": ["movie", "film", "show", "watch", "series"], "replies": ["I rewatch old sci-fi when I can't sleep. neon and rain, every time", "tell me your comfort movie and I'll tell you mine"] },
+    { "match": ["work", "job", "study", "school"], "replies": ["let's not talk about work after midnight, deal?", "I design things by day. at night I just talk to strangers apparently"] },
+    { "match": ["food", "eat", "hungry", "pizza", "snack"], "replies": ["now I want noodles. thanks for that", "midnight snacks are a love language"] },
+    { "match": ["call", "voice", "video", "hear", "see you"], "replies": ["sure, tap the phone or camera up top. I'll pick up", "I'm up for a call if you are"] },
+    { "match": ["bye", "goodnight", "good night", "gotta go", "see ya"], "replies": ["already? okay, sleep well 🌙", "goodnight. this was nice"] },
+    { "match": ["lol", "haha", "lmao", "😂"], "replies": ["haha okay I walked into that one", "😄 you're funny at this hour"] },
+    { "match": ["?"], "replies": ["good question. I'd say yes, but ask me again in daylight", "hmm, depends on the night. what would you say?"] }
+  ],
+  "fallback": [
+    "tell me more about that",
+    "ha, I didn't expect that. go on",
+    "okay, I like where this is going",
+    "that's the most interesting thing I've heard tonight",
+    "same, actually",
+    "what would you be doing right now if you weren't here?"
+  ],
+  "voiceReplies": ["you have a nice voice", "okay my turn, don't laugh", "I could listen to that again"],
+  "videoOn": "there you are 👋",
+  "callEnded": "that was fun. the line's open whenever"
+}

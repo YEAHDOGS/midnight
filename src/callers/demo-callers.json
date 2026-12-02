@@ -1,0 +1,14 @@
+[
+  { "id": "sim-caller-mara", "name": "Mara", "city": "Lisbon", "topic": "Describe your view right now and I will describe mine" },
+  { "id": "sim-caller-jonas", "name": "Jonas", "city": "Tulsa", "topic": "Settle it: is cereal a soup?" },
+  { "id": "sim-caller-ines", "name": "Ines", "city": "San Diego", "topic": "Can't sleep. Tell me about your day" },
+  { "id": "sim-caller-rowan", "name": "Rowan", "city": "Dallas", "topic": "Practicing my Spanish, be patient with me" },
+  { "id": "sim-caller-kofi", "name": "Kofi", "city": "Accra", "topic": "The song stuck in your head, and why" },
+  { "id": "sim-caller-yuki", "name": "Yuki", "city": "Osaka", "topic": "Night shift break. Ten minutes of anything" },
+  { "id": "sim-caller-lena", "name": "Lena", "city": "Berlin", "topic": "Tell me something you have never told anyone" },
+  { "id": "sim-caller-theo", "name": "Theo", "city": "Montreal", "topic": "Walking home, keep me company" },
+  { "id": "sim-caller-amara", "name": "Amara", "city": "Lagos", "topic": "Best meal you ever had, in detail" },
+  { "id": "sim-caller-sol", "name": "Sol", "city": "Austin", "topic": "Help me name my band" },
+  { "id": "sim-caller-noor", "name": "Noor", "city": "Amman", "topic": "Two truths and a lie" },
+  { "id": "sim-caller-finn", "name": "Finn", "city": "Galway", "topic": "It is raining here. What is it doing there?" }
+]
